@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludyte H3 Prompt — 설치·사용 매뉴얼</title>
+<meta name="description" content="Ludyte H3 Prompt 스킬의 설치 3경로와 작성 순서, 모드 판정, 형식 요약, 보내기 전 점검을 한 장으로 정리한 매뉴얼.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#07080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f6b756'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial' font-size='12' font-weight='700' text-anchor='middle' fill='%23191307'%3EH3%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#07080c; --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.15);
+  --text:#ece9e4; --muted:#9aa0ae; --dim:#6d7383;
+  --amber:#f6b756; --amber2:#ffd18b; --cyan:#5fd8e6; --green:#7fdca6;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:"Pretendard","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(900px 520px at 8% -12%,rgba(246,183,86,.11),transparent 62%),radial-gradient(760px 470px at 94% 0,rgba(95,216,230,.08),transparent 62%)}
+a{color:var(--amber2)}
+h1,h2,h3,h4{line-height:1.28;letter-spacing:-.015em;margin:0}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:5px 0}
+code{font-family:var(--mono);font-size:.9em;background:rgba(255,255,255,.06);padding:1px 5px;border-radius:5px;color:#e9dcc4;overflow-wrap:anywhere}
+.wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(7,8,12,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hdr{max-width:900px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:12px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--text)}
+.mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(150deg,#ffd18b,#e5923c);color:#191307;display:grid;place-items:center;font-weight:800;font-size:11px}
+.brand b{font-size:13.5px}
+.brand small{display:block;font-size:10px;color:var(--dim);letter-spacing:.04em}
+.hdr nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.hdr nav::-webkit-scrollbar{display:none}
+.hdr nav a{font-size:12.5px;color:var(--muted);text-decoration:none;padding:6px 9px;border-radius:7px;white-space:nowrap}
+.hdr nav a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+main{padding:38px 0 60px}
+h1{font-size:clamp(25px,4vw,34px);font-weight:800;margin-bottom:12px}
+.lede{color:#c6c9d2;font-size:15px;max-width:66ch}
+section{margin-top:38px;padding-top:26px;border-top:1px solid var(--line)}
+h2{font-size:clamp(19px,2.4vw,23px);font-weight:750;margin-bottom:10px}
+h2 span.n{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:.12em;margin-right:8px}
+h3{font-size:15.5px;margin:22px 0 8px;color:#e9e4d9}
+h4{font-size:13.5px;margin:16px 0 6px;color:#dcd7cc}
+.muted{color:var(--muted);font-size:13.5px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.scroll{overflow-x:auto}
+th{text-align:left;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);padding:9px 11px;border-bottom:1px solid var(--line2);background:rgba(255,255,255,.02);white-space:nowrap}
+td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;color:#cfd3dc}
+tr:last-child td{border-bottom:0}
+td:first-child{color:var(--text);font-weight:600}
+td.mono,.mono{font-family:var(--mono);font-size:11.8px;font-weight:400}
+.code{position:relative;margin:10px 0;display:flex;flex-direction:column}
+.code pre{margin:0;padding:16px 14px 13px;background:#0a0c12;border:1px solid var(--line2);border-radius:10px;overflow:auto;font-family:var(--mono);font-size:12px;line-height:1.7;color:#cdd4e0;white-space:pre;tab-size:2}
+.cp{align-self:flex-end;position:relative;z-index:2;margin:0 8px -10px 0;background:#161b26;border:1px solid var(--line2);color:var(--muted);font-family:var(--mono);font-size:10px;padding:4px 8px;border-radius:6px;cursor:pointer;letter-spacing:.05em}
+.cp:hover{color:var(--text);background:rgba(255,255,255,.13)}
+.cp.copied{color:#8fe3c0;border-color:rgba(143,227,192,.45)}
+.note{border-left:2px solid var(--amber);background:rgba(246,183,86,.07);border-radius:0 9px 9px 0;padding:11px 14px;font-size:13.2px;color:#e8dfcd;margin:12px 0}
+.note.cyan{border-color:var(--cyan);background:rgba(95,216,230,.07);color:#d3ebee}
+.note p:last-child,.note ul:last-child{margin-bottom:0}
+.check{list-style:none;padding:0}
+.check li{position:relative;padding-left:23px;font-size:13.2px;color:#c9cdd6}
+.check li::before{content:"✓";position:absolute;left:0;color:var(--green);font-family:var(--mono);font-size:12px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:10px 0}
+.steps li{counter-increment:s;position:relative;padding-left:36px;margin:12px 0;font-size:13.6px;color:#cdd1da}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:7px;background:rgba(246,183,86,.13);border:1px solid rgba(246,183,86,.3);color:var(--amber2);display:grid;place-items:center;font-family:var(--mono);font-size:11.5px}
+.steps b{color:#efe9dc}
+footer{border-top:1px solid var(--line);padding:20px 0 44px;font-size:12px;color:var(--dim);display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+footer a{color:var(--muted)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);background:#1b2130;border:1px solid var(--line2);color:var(--text);font-size:12.5px;padding:8px 14px;border-radius:9px;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:40}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:640px){
+  .hdr{padding:8px 14px;flex-wrap:wrap}
+  .hdr nav{flex-basis:100%;margin-top:4px;border-top:1px solid var(--line);padding-top:5px}
+  .wrap{padding:0 15px}
+  .code pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px}
+  h1{font-size:24px}
+  main{padding-top:28px}
+}
+@media print{
+  body{background:#fff;color:#111}
+  body::before,.cp,#toast{display:none}
+  header.top{position:static;background:none;border-bottom:1px solid #ccc}
+  .hdr nav{display:none}
+  .code pre{background:#f6f6f6;color:#111;border-color:#ccc;white-space:pre-wrap}
+  a{color:#111}
+  section{page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="hdr">
+    <a class="brand" href="index.html"><span class="mark">H3</span><span><b>Ludyte H3 Prompt</b><small>설치·사용 매뉴얼</small></span></a>
+    <nav aria-label="매뉴얼 목차">
+      <a href="#install">설치</a>
+      <a href="#mode">모드</a>
+      <a href="#write">작성</a>
+      <a href="#check">점검</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>H3 프롬프트 스킬, 설치하고 한 컷 쓰기까지</h1>
+  <p class="lede">이 매뉴얼은 <b>설치</b>, <b>모드 하나 고르기</b>, <b>프롬프트 한 편 쓰기</b>, <b>보내기 전 점검</b> 네 부분만 담았습니다. 형식 전체와 템플릿은 <a href="index.html">메인 페이지</a>에 있습니다.</p>
+
+  <div class="note cyan">
+    <b>30초 요약.</b> ZIP을 설치하면, 영상을 요청하기 전에 스킬이 먼저 읽힙니다. 첨부한 참조와 역할로 모드를 정하고, 그 모드의 형식(3필드 또는 6섹션)으로 프롬프트를 다시 씁니다. 사용자는 내용만 주면 됩니다.
+  </div>
+
+  <section id="install">
+    <h2><span class="n">01</span>설치 — 셋 중 하나</h2>
+
+    <h3>Pickle — 대화창에 주소나 ZIP을</h3>
+    <div class="code">
+      <button class="cp" data-copy="m1" type="button">COPY</button>
+      <pre id="m1">https://theloz33-bot.github.io/ludyte-h3-prompt/ludyte-h3-prompt-skill.zip
+이 파일 설치하고, ludyte-h3-prompt 스킬이 5모드를 어떻게 나누는지 요약해줘.</pre>
+    </div>
+
+    <h3>Claude (웹·앱) — Settings → Capabilities → Skills</h3>
+    <p class="muted">ZIP을 내려받아 업로드하고 목록에서 켭니다. ZIP 안에 <code>ludyte-h3-prompt/</code> 폴더 하나로 들어 있어 그대로 올리면 됩니다.</p>
+    <div class="code">
+      <button class="cp" data-copy="m2" type="button">COPY</button>
+      <pre id="m2">ludyte-h3-prompt 스킬이 뭐 하는 스킬이야? 5모드와 3필드 구조로 요약하고,
+첫 프레임 이미지 한 장으로 8초 영상을 만들 때 어떤 형식으로 프롬프트를 쓰는지 보여줘.</pre>
+    </div>
+
+    <h3>Claude Code — 터미널</h3>
+    <div class="code">
+      <button class="cp" data-copy="m3" type="button">COPY</button>
+      <pre id="m3">unzip -o ludyte-h3-prompt-skill.zip -d ~/.claude/skills/
+ls ~/.claude/skills/ludyte-h3-prompt
+
+# 프로젝트 안에만 넣을 때
+mkdir -p .claude/skills &amp;&amp; unzip -o ludyte-h3-prompt-skill.zip -d .claude/skills/</pre>
+    </div>
+    <p class="muted">설치 뒤 준비물은 없습니다. 문서 세 개로만 되어 있고 외부 통신이 없습니다.</p>
+  </section>
+
+  <section id="mode">
+    <h2><span class="n">02</span>모드 — 첨부가 정합니다</h2>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>붙인 것</th><th>모드</th><th>형식</th></tr></thead>
+        <tbody>
+          <tr><td>아무것도 없이 글만</td><td class="mono">T2VA</td><td>3필드</td></tr>
+          <tr><td>이미지 1장 · 첫 프레임</td><td class="mono">I2VA</td><td>정렬 문장 + 3필드</td></tr>
+          <tr><td>첫 프레임 + 끝 프레임</td><td class="mono">FL2VA</td><td>정렬 문장 + 3필드</td></tr>
+          <tr><td>끝 프레임만</td><td class="mono">L2VA</td><td>정렬 문장 + 3필드</td></tr>
+          <tr><td>인물·장면·스타일·목소리·오디오 등 그 밖의 참조</td><td class="mono">Ref2VA</td><td>6섹션</td></tr>
+          <tr><td>원본 영상(고치기·이어붙이기)</td><td class="mono">Ref2VA · edit_source</td><td>6섹션</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">섞여 있으면 Ref2VA입니다. 캐릭터 시트 + 첫 프레임, 이미지 + 보컬 스템 모두 참조 모드로 갑니다.</p>
+  </section>
+
+  <section id="write">
+    <h2><span class="n">03</span>작성 — 네 걸음</h2>
+    <ol class="steps">
+      <li><b>모드를 정합니다.</b> 참조의 역할(첫 프레임·끝 프레임·identity·edit_source…)을 먼저 정하면 모드가 따라옵니다.</li>
+      <li><b>숫자를 확정합니다.</b> 길이(5~15초), 대사 원문, 오디오 의도(배경음악 없음 / 무음). 30초가 필요하면 15초 × 2로 나눕니다.</li>
+      <li><b>형식에 채웁니다.</b> 기본 모드는 정렬 문장 + 3필드, 참조 모드는 6섹션. 본문은 영어, 대사만 <code>&lt;d&gt;[Korean] …&lt;/d&gt;</code> 안에 원문 그대로.</li>
+      <li><b>그대로 보냅니다.</b> 길이·화면비 파라미터를 프롬프트와 같게 맞추고, 프롬프트는 고치지 않고 붙여 넣습니다.</li>
+    </ol>
+
+    <h3>기본 형식</h3>
+    <div class="code">
+      <button class="cp" data-copy="m4" type="button">COPY</button>
+      <pre id="m4">&lt;정렬 문장 — I2VA / FL2VA / L2VA만&gt;
+
+integrated_multimodal_description: [Shot 1] ...
+
+overall_soundscape: ...
+
+non_diegetic_music: ...</pre>
+    </div>
+
+    <h3>참조 형식</h3>
+    <div class="code">
+      <button class="cp" data-copy="m5" type="button">COPY</button>
+      <pre id="m5">subject_definitions:
+...
+summary:
+...
+retention_analysis:
+...
+detailed_description:
+...
+overall_soundscape:
+...
+non_diegetic_music:
+...</pre>
+    </div>
+    <div class="note">
+      필드명·섹션명·라벨(<code>&lt;Subject N&gt;</code>·<code>&lt;Picture N&gt;</code>·<code>&lt;Video N&gt;</code>·<code>&lt;Audio N&gt;</code>)·마커(<code>fully_preserved</code> 등)는 <b>한 글자도 바꾸지 않습니다</b>. 모델이 이 토큰을 그대로 학습했습니다.
+    </div>
+  </section>
+
+  <section id="check">
+    <h2><span class="n">04</span>보내기 전 점검</h2>
+    <ul class="check">
+      <li>정렬 문장이 모드에 맞고 <code>S.SS</code>가 실제 길이인가</li>
+      <li>필드 순서·철자가 맞고 사이에 빈 줄이 있는가</li>
+      <li>마지막 컷 시각 &lt; 영상 길이, 샷 번호가 연속인가</li>
+      <li><code>&lt;d&gt;</code> 안에 언어 태그와 원문 대사만 있는가</li>
+      <li>라벨이 실제 첨부와 1:1로 맞는가</li>
+      <li>사운드 두 필드에 대사·가사를 되풀이하지 않았는가</li>
+    </ul>
+
+    <h3>어긋났을 때</h3>
+    <p class="muted">직전 프롬프트에서 요청받은 부분만 고칩니다. 흔한 원인은 컷 시각 초과, 한 샷에 동작 과다, 대사가 길이에 비해 김, 키프레임과 본문 묘사의 불일치입니다.</p>
+  </section>
+
+  <section id="faq">
+    <h2><span class="n">05</span>자주 묻는 것</h2>
+    <h4>뮤비 전체 제작도 되나요?</h4>
+    <p class="muted">아니요. 이 패키지는 <b>영상 프롬프트 작성</b>만 담았습니다. 기획·음원 분석·자막·편집·마스터까지는 <a href="/ludyte-mv-studio/">Ludyte MV Studio</a>를 보세요.</p>
+    <h4>스틸 이미지 생성에도 쓰나요?</h4>
+    <p class="muted">아니요. 영상 요청에만 씁니다. 이미지 생성은 별개입니다.</p>
+    <h4>영어를 몰라도 되나요?</h4>
+    <p class="muted">됩니다. 요청과 대사는 한국어로 주면 되고, 본문만 영어로 바뀝니다. 대사 원문은 한국어 그대로 보존됩니다.</p>
+    <h4>왜 형식을 꼭 지켜야 하나요?</h4>
+    <p class="muted">H3가 그 형식으로 학습됐기 때문입니다. 자유 문장으로 보내면 샷 전환·카메라·립싱크·사운드가 덜 정확하게 나옵니다.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div>Ludyte H3 Prompt · 매뉴얼 · 정적 페이지, 추적 스크립트 없음</div>
+  <div><a href="index.html">메인으로</a> · <a href="ludyte-h3-prompt-skill.zip" download>ZIP 받기</a></div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var toast=document.getElementById('toast'),t;
+  function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(t);t=setTimeout(function(){toast.classList.remove('on')},1500)}
+  function fb(text){var a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.top='-999px';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(a);return ok}
+  document.querySelectorAll('.cp[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var el=document.getElementById(b.getAttribute('data-copy'));if(!el)return;
+      var done=function(ok){if(ok){var l=b.textContent;b.textContent='COPIED';b.classList.add('copied');say('복사했습니다');setTimeout(function(){b.textContent=l;b.classList.remove('copied')},1400)}else{say('복사가 막혔습니다 — 직접 선택해 주세요')}};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(el.textContent).then(function(){done(true)},function(){done(fb(el.textContent))})}else{done(fb(el.textContent))}
+    });
+  });
+})();
+</script>
+</body>
+</html>
