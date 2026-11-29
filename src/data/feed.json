@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,20 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "AI 안경은 잡았는데, 가리개가 품절이었다",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/exam-ai-glasses-detector-shortage/",
+          "date": "2026-11-29",
+          "category": "시사 4컷",
+          "excerpt": "지난 28일 보건의료인 국가시험 4종이 전파탐지기와 무작위 확인 전화로 치러졌다. 스마트안경과 초소형 카메라를 막겠다는 대책인데, 정작 몸을 가리는 가운형 가리개는 물량이 모자라 컴퓨터 기반 시험부터 쓰기로 했다."
+        },
+        {
+          "title": "눈·비에 젖은 겨울 신발, 드라이기보다 '속 비우기와 바람'부터 — 냄새 없이 말리는 순서",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-wet-shoes-drying/",
+          "date": "2026-11-29",
+          "category": "생활 정보",
+          "excerpt": "젖은 겨울 신발은 뜨거운 바람으로 빨리 말리기보다, 깔창과 끈을 빼서 속을 비우고 신문지 같은 흡수재로 물기를 먼저 빼낸 뒤 바람이 통하는 그늘에서 말리는 쪽이 신발 상태와 냄새 모두에 낫다."
+        },
         {
           "title": "배달지 바꾸는 창구에서 하루 11만 명 주소가 샜다",
           "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/epost-delivery-address-leak/",
@@ -214,7 +228,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 29,
+      "count": 31,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -231,6 +245,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "A Style Sheet for Repeat Clients: Keeping Every AI Video Job in the Same Look",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-repeat-client-style-sheet/",
+          "date": "2026-11-29",
+          "category": "Short-Form Production",
+          "excerpt": "The second job for a client is where AI video drifts: a slightly different character, a new voice, captions in another font. A short style sheet kept per client, with locked references, prompt fragments, voice settings and caption rules, makes the tenth video look like it came from the same studio as the first."
+        },
         {
           "title": "The Brief Before the First Generation: A One-Page Intake for AI Video Jobs",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-client-brief-intake/",
@@ -365,7 +386,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 19,
+      "count": 20,
       "categories": [
         "Short-Form Production",
         "Product",
