@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,20 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "AI는 무조건 준다는데, 창구에는 그런 제도가 없다",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-invented-welfare-complaint/",
+          "date": "2026-12-01",
+          "category": "시사 4컷",
+          "excerpt": "AI가 '무조건 드리는 지원금'이라고 답한 것을 믿고 창구에 오면, 그런 제도는 없다. 12월 1일 뉴스1이 전한 행정복지센터·국세청 콜센터의 민원 현장에는 AI가 지어낸 제도를 확인해 주느라 진땀 빼는 사람들이 있었다."
+        },
+        {
+          "title": "니트 세탁, 줄어들고 보풀 나기 전에 — 라벨 확인부터 눕혀 말리기까지 순서",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-knit-wash-pilling/",
+          "date": "2026-12-01",
+          "category": "생활 정보",
+          "excerpt": "니트가 줄어들고 늘어나는 건 대개 뜨거운 물, 비비는 마찰, 옷걸이 건조 때문이다. 케어 라벨부터 확인하고, 미지근하거나 찬물에 눌러 빨고, 수건으로 물기를 빼서 눕혀 말리는 순서만 지켜도 모양이 오래간다."
+        },
         {
           "title": "AI가 대신 건 전화, 고객센터는 받지 않았다",
           "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-agent-call-center-blocked/",
@@ -242,7 +256,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 33,
+      "count": 35,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -259,6 +273,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "The Frame Before the Play Button: Choosing Cover Frames for AI Short-Form Videos",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-short-form-cover-frame/",
+          "date": "2026-12-01",
+          "category": "Short-Form Production",
+          "excerpt": "The cover frame is the one image of your short that people see before they decide to watch, and with generated footage it is often left to chance. Choosing it on purpose, from a shot you planned for it, is a small step that sits between a finished cut and a published one."
+        },
         {
           "title": "Before You Hit Send: A Pre-Delivery QC Pass for AI Video Cuts",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-pre-delivery-qc-pass/",
@@ -407,7 +428,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 21,
+      "count": 22,
       "categories": [
         "Short-Form Production",
         "Product",
