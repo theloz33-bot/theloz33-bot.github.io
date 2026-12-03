@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,20 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "쌈은 싸졌는데, 싸 먹을 고기가 없다",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/lettuce-cheap-meat-expensive-basket/",
+          "date": "2026-12-03",
+          "category": "시사 4컷",
+          "excerpt": "11월 소비자물가는 2.7%로 석 달 연속 2%대를 지켰다. 그런데 이 숫자를 끌어내린 건 채소값이고, 밥상의 단백질은 반대로 올랐다. 상추는 27.7% 내렸는데 국산 쇠고기는 9.3% 올랐다."
+        },
+        {
+          "title": "귤 한 박스, 상하기 전에 — 맛보다 '골라내기와 펼쳐 두기'부터 보관 순서",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-tangerine-box-storage/",
+          "date": "2026-12-03",
+          "category": "생활 정보",
+          "excerpt": "귤을 박스째 사 두면 아래쪽부터 무르고 곰팡이가 번지기 쉽다. 받자마자 꺼내 상한 것을 골라내고, 눌리지 않게 펼쳐 서늘한 곳에 두는 순서만 지켜도 끝까지 먹는 귤이 늘어난다."
+        },
         {
           "title": "AI가 부른 노래가 1위, 트로피 주인은 아직 없다",
           "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-vocal-no1-chart-criteria/",
@@ -270,7 +284,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 37,
+      "count": 39,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -287,6 +301,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Silent Shots, Real Room: Building an Ambience and Sound-Effects Layer for AI Video",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-sound-layer-ambience-sfx/",
+          "date": "2026-12-03",
+          "category": "Short-Form Production",
+          "excerpt": "Generated shots often arrive silent, or with audio you would not ship. A thin layer of room tone, ambience and a few placed effects is what makes a cut of separate AI takes feel like one place, and it is easier to plan per shot than to patch at the end."
+        },
         {
           "title": "One Job, Three Shapes: Planning AI Video Shots for 9:16, 1:1 and 16:9 Deliverables",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-multi-aspect-ratio-deliverables/",
@@ -449,7 +470,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 23,
+      "count": 24,
       "categories": [
         "Short-Form Production",
         "Product",
