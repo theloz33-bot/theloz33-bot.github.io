@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,27 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "정년 65세까지 12년, 합의는 1년 8개월 만에 끝났다",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/retirement-age-65-twelve-years/",
+          "date": "2026-12-04",
+          "category": "시사 4컷",
+          "excerpt": "1년 8개월을 이야기했지만 노사는 끝내 한 줄에 서지 못했다. 민주당이 중재안을 법안으로 올렸다. 정년은 2029년부터 2년마다 한 살씩 올라 2037년에 65세가 된다. 문제는 그 12년을 누가 어떻게 버티느냐다."
+        },
+        {
+          "title": "겨울 아침 앞유리 성에, 뜨거운 물보다 '시동과 송풍 방향'부터 — 성에·김서림 없애는 순서",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-windshield-frost-defog/",
+          "date": "2026-12-04",
+          "category": "생활 정보",
+          "excerpt": "겨울 아침 앞유리 성에는 뜨거운 물을 붓기보다 시동을 걸고 송풍을 앞유리로 돌린 뒤 녹는 만큼 긁어내는 순서가 안전하다. 실내 김서림은 외기 유입과 에어컨 제습으로 잡는다."
+        },
+        {
+          "title": "아직도 손으로 편집하고 계신가요? CapCut × ChatGPT 플러그인으로 30분 작업을 3분으로 줄이는 법",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/capcut-chatgpt-plugin-tutorial/",
+          "date": "2026-12-03",
+          "category": "AI 제작",
+          "excerpt": "영상 편집에 30분씩 쓰던 작업을 3분으로 줄이는 실전 워크플로우. CapCut을 ChatGPT에 연결하는 1단계부터 클립 순서 지시, 타임라인 미리보기 확인까지 실제 작업 화면과 함께 정리했습니다."
+        },
         {
           "title": "쌈은 싸졌는데, 싸 먹을 고기가 없다",
           "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/lettuce-cheap-meat-expensive-basket/",
@@ -284,7 +305,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 39,
+      "count": 42,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -301,6 +322,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "From Script to Shot List: Breaking a 30-Second Script into Generatable AI Video Shots",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-script-to-shot-list/",
+          "date": "2026-12-04",
+          "category": "Short-Form Production",
+          "excerpt": "A script is not something an AI video model can generate. Turning each line into shots with one action, one framing and a planned length is the step that decides how many generations a job needs and whether the cut will fit the voiceover."
+        },
         {
           "title": "Silent Shots, Real Room: Building an Ambience and Sound-Effects Layer for AI Video",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-sound-layer-ambience-sfx/",
@@ -470,7 +498,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 24,
+      "count": 25,
       "categories": [
         "Short-Form Production",
         "Product",
