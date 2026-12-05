@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,20 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "AI가 금을 녹였다, 비트코인 하루 10.7% 폭락",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-crypto-decryption-shock-bitcoin-crash/",
+          "date": "2026-12-05",
+          "category": "시사 4컷",
+          "excerpt": "디지털 금이라던 비트코인이 하루 만에 10.7% 빠졌다. 원인은 해킹이 아니라 '해킹이 가능해질지 모른다'는 경고였다. 미국 정부와 빅테크 8곳이 같은 날 같은 말을 했고, 시장은 먼저 팔았다."
+        },
+        {
+          "title": "겨울 빙판길, 신발보다 '보폭과 두 손'부터 — 덜 미끄러지게 걷는 순서",
+          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-icy-sidewalk-walking/",
+          "date": "2026-12-05",
+          "category": "생활 정보",
+          "excerpt": "빙판길에서는 좋은 신발보다 걷는 방식이 먼저다. 보폭을 줄이고 발바닥 전체로 디디며, 주머니에서 손을 빼고 미끄러운 곳을 미리 알아 두는 순서가 넘어짐을 줄인다."
+        },
         {
           "title": "정년 65세까지 12년, 합의는 1년 8개월 만에 끝났다",
           "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/retirement-age-65-twelve-years/",
@@ -305,7 +319,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 42,
+      "count": 44,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -322,6 +336,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Shots That Cut Together: Screen Direction, Eyelines and Match Cuts for AI Video",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-shot-continuity-cuts/",
+          "date": "2026-12-05",
+          "category": "Short-Form Production",
+          "excerpt": "AI shots that look great on their own often jump when placed side by side. Deciding screen direction, eyelines and cut points in the shot list, before generating, is what makes separate generations read as one scene."
+        },
         {
           "title": "From Script to Shot List: Breaking a 30-Second Script into Generatable AI Video Shots",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-script-to-shot-list/",
@@ -498,7 +519,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 25,
+      "count": 26,
       "categories": [
         "Short-Form Production",
         "Product",
