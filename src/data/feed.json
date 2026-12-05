@@ -4,316 +4,316 @@
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
       "name_en": "Omong Life & AI Lab",
-      "url": "https://theloz33-bot.github.io/omong-kr-lab/",
-      "rss": "https://theloz33-bot.github.io/omong-kr-lab/rss.xml",
+      "url": "https://blog.omongstudio.com/",
+      "rss": "https://blog.omongstudio.com/rss.xml",
       "language": "ko",
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
         {
           "title": "AI가 금을 녹였다, 비트코인 하루 10.7% 폭락",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-crypto-decryption-shock-bitcoin-crash/",
+          "url": "https://blog.omongstudio.com/posts/ai-crypto-decryption-shock-bitcoin-crash/",
           "date": "2026-12-05",
           "category": "시사 4컷",
           "excerpt": "디지털 금이라던 비트코인이 하루 만에 10.7% 빠졌다. 원인은 해킹이 아니라 '해킹이 가능해질지 모른다'는 경고였다. 미국 정부와 빅테크 8곳이 같은 날 같은 말을 했고, 시장은 먼저 팔았다."
         },
         {
           "title": "겨울 빙판길, 신발보다 '보폭과 두 손'부터 — 덜 미끄러지게 걷는 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-icy-sidewalk-walking/",
+          "url": "https://blog.omongstudio.com/posts/winter-icy-sidewalk-walking/",
           "date": "2026-12-05",
           "category": "생활 정보",
           "excerpt": "빙판길에서는 좋은 신발보다 걷는 방식이 먼저다. 보폭을 줄이고 발바닥 전체로 디디며, 주머니에서 손을 빼고 미끄러운 곳을 미리 알아 두는 순서가 넘어짐을 줄인다."
         },
         {
           "title": "정년 65세까지 12년, 합의는 1년 8개월 만에 끝났다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/retirement-age-65-twelve-years/",
+          "url": "https://blog.omongstudio.com/posts/retirement-age-65-twelve-years/",
           "date": "2026-12-04",
           "category": "시사 4컷",
           "excerpt": "1년 8개월을 이야기했지만 노사는 끝내 한 줄에 서지 못했다. 민주당이 중재안을 법안으로 올렸다. 정년은 2029년부터 2년마다 한 살씩 올라 2037년에 65세가 된다. 문제는 그 12년을 누가 어떻게 버티느냐다."
         },
         {
           "title": "겨울 아침 앞유리 성에, 뜨거운 물보다 '시동과 송풍 방향'부터 — 성에·김서림 없애는 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-windshield-frost-defog/",
+          "url": "https://blog.omongstudio.com/posts/winter-windshield-frost-defog/",
           "date": "2026-12-04",
           "category": "생활 정보",
           "excerpt": "겨울 아침 앞유리 성에는 뜨거운 물을 붓기보다 시동을 걸고 송풍을 앞유리로 돌린 뒤 녹는 만큼 긁어내는 순서가 안전하다. 실내 김서림은 외기 유입과 에어컨 제습으로 잡는다."
         },
         {
           "title": "아직도 손으로 편집하고 계신가요? CapCut × ChatGPT 플러그인으로 30분 작업을 3분으로 줄이는 법",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/capcut-chatgpt-plugin-tutorial/",
+          "url": "https://blog.omongstudio.com/posts/capcut-chatgpt-plugin-tutorial/",
           "date": "2026-12-03",
           "category": "AI 제작",
           "excerpt": "영상 편집에 30분씩 쓰던 작업을 3분으로 줄이는 실전 워크플로우. CapCut을 ChatGPT에 연결하는 1단계부터 클립 순서 지시, 타임라인 미리보기 확인까지 실제 작업 화면과 함께 정리했습니다."
         },
         {
           "title": "쌈은 싸졌는데, 싸 먹을 고기가 없다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/lettuce-cheap-meat-expensive-basket/",
+          "url": "https://blog.omongstudio.com/posts/lettuce-cheap-meat-expensive-basket/",
           "date": "2026-12-03",
           "category": "시사 4컷",
           "excerpt": "11월 소비자물가는 2.7%로 석 달 연속 2%대를 지켰다. 그런데 이 숫자를 끌어내린 건 채소값이고, 밥상의 단백질은 반대로 올랐다. 상추는 27.7% 내렸는데 국산 쇠고기는 9.3% 올랐다."
         },
         {
           "title": "귤 한 박스, 상하기 전에 — 맛보다 '골라내기와 펼쳐 두기'부터 보관 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-tangerine-box-storage/",
+          "url": "https://blog.omongstudio.com/posts/winter-tangerine-box-storage/",
           "date": "2026-12-03",
           "category": "생활 정보",
           "excerpt": "귤을 박스째 사 두면 아래쪽부터 무르고 곰팡이가 번지기 쉽다. 받자마자 꺼내 상한 것을 골라내고, 눌리지 않게 펼쳐 서늘한 곳에 두는 순서만 지켜도 끝까지 먹는 귤이 늘어난다."
         },
         {
           "title": "AI가 부른 노래가 1위, 트로피 주인은 아직 없다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-vocal-no1-chart-criteria/",
+          "url": "https://blog.omongstudio.com/posts/ai-vocal-no1-chart-criteria/",
           "date": "2026-12-02",
           "category": "시사 4컷",
           "excerpt": "11월 29일 SBS '인기가요' 1위는 생성형 AI로 멜로디와 보컬을 만든 머무르의 곡이었다. 지상파 음악방송에서 AI 활용곡이 1위를 한 첫 사례다. 방송사는 '특정 음원을 뺄 수 없다'고 했고, 가요계는 기준을 요구했다. 정작 그 기준은 아직 없다."
         },
         {
           "title": "눈길 달린 뒤 세차, 광택보다 '하부 염화칼슘'부터 — 겨울 세차 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-car-wash-deicing-salt/",
+          "url": "https://blog.omongstudio.com/posts/winter-car-wash-deicing-salt/",
           "date": "2026-12-02",
           "category": "생활 정보",
           "excerpt": "눈 온 뒤 도로에 뿌리는 제설제는 차 하부와 휠, 문 아래쪽에 남아 녹을 부른다. 겨울 세차는 반짝이는 겉면보다 하부와 틈새를 먼저 헹구고, 물기를 남기지 않고 말리는 순서가 핵심이다."
         },
         {
           "title": "AI는 무조건 준다는데, 창구에는 그런 제도가 없다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-invented-welfare-complaint/",
+          "url": "https://blog.omongstudio.com/posts/ai-invented-welfare-complaint/",
           "date": "2026-12-01",
           "category": "시사 4컷",
           "excerpt": "AI가 '무조건 드리는 지원금'이라고 답한 것을 믿고 창구에 오면, 그런 제도는 없다. 12월 1일 뉴스1이 전한 행정복지센터·국세청 콜센터의 민원 현장에는 AI가 지어낸 제도를 확인해 주느라 진땀 빼는 사람들이 있었다."
         },
         {
           "title": "니트 세탁, 줄어들고 보풀 나기 전에 — 라벨 확인부터 눕혀 말리기까지 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-knit-wash-pilling/",
+          "url": "https://blog.omongstudio.com/posts/winter-knit-wash-pilling/",
           "date": "2026-12-01",
           "category": "생활 정보",
           "excerpt": "니트가 줄어들고 늘어나는 건 대개 뜨거운 물, 비비는 마찰, 옷걸이 건조 때문이다. 케어 라벨부터 확인하고, 미지근하거나 찬물에 눌러 빨고, 수건으로 물기를 빼서 눕혀 말리는 순서만 지켜도 모양이 오래간다."
         },
         {
           "title": "AI가 대신 건 전화, 고객센터는 받지 않았다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-agent-call-center-blocked/",
+          "url": "https://blog.omongstudio.com/posts/ai-agent-call-center-blocked/",
           "date": "2026-11-30",
           "category": "시사 4컷",
           "excerpt": "지난 23일 SK텔레콤·KT·LG유플러스와 네이버가 AI 에이전트가 건 고객센터 전화를 받지 않겠다고 밝혔다. 본인 확인도, 위임 범위도 검증할 방법이 없다는 이유다. 편한 전화 한 통이 상담원의 50분이 되는 구조를 정리했다."
         },
         {
           "title": "겨울 패딩 세탁, 세제보다 '케어 라벨'부터 — 집에서 빨고 말리고 부풀리는 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-padding-wash-dry/",
+          "url": "https://blog.omongstudio.com/posts/winter-padding-wash-dry/",
           "date": "2026-11-30",
           "category": "생활 정보",
           "excerpt": "패딩은 세제를 고르기 전에 안쪽 케어 라벨부터 확인하는 게 먼저다. 물세탁이 가능한 표시라면 지퍼를 잠그고 뒤집어 약하게 빨고, 충전재가 뭉치지 않게 눕혀 말리며 중간중간 두드려 부풀리는 순서가 기본이다."
         },
         {
           "title": "AI 안경은 잡았는데, 가리개가 품절이었다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/exam-ai-glasses-detector-shortage/",
+          "url": "https://blog.omongstudio.com/posts/exam-ai-glasses-detector-shortage/",
           "date": "2026-11-29",
           "category": "시사 4컷",
           "excerpt": "지난 28일 보건의료인 국가시험 4종이 전파탐지기와 무작위 확인 전화로 치러졌다. 스마트안경과 초소형 카메라를 막겠다는 대책인데, 정작 몸을 가리는 가운형 가리개는 물량이 모자라 컴퓨터 기반 시험부터 쓰기로 했다."
         },
         {
           "title": "눈·비에 젖은 겨울 신발, 드라이기보다 '속 비우기와 바람'부터 — 냄새 없이 말리는 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-wet-shoes-drying/",
+          "url": "https://blog.omongstudio.com/posts/winter-wet-shoes-drying/",
           "date": "2026-11-29",
           "category": "생활 정보",
           "excerpt": "젖은 겨울 신발은 뜨거운 바람으로 빨리 말리기보다, 깔창과 끈을 빼서 속을 비우고 신문지 같은 흡수재로 물기를 먼저 빼낸 뒤 바람이 통하는 그늘에서 말리는 쪽이 신발 상태와 냄새 모두에 낫다."
         },
         {
           "title": "배달지 바꾸는 창구에서 하루 11만 명 주소가 샜다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/epost-delivery-address-leak/",
+          "url": "https://blog.omongstudio.com/posts/epost-delivery-address-leak/",
           "date": "2026-11-28",
           "category": "시사 4컷",
           "excerpt": "인터넷우체국의 '수취인 배달장소 변경서비스'가 해외 IP 해킹을 당해 등기우편 수취인의 이름·주소·전화번호가 유출됐다. 분석이 끝난 하루치만 11만3,855명. 우체국이 당부한 건 '사칭 문자를 조심하라'는 한 문장이었다."
         },
         {
           "title": "겨울 환기, 오래 열기보다 '짧게 맞바람'부터 — 추위 덜 타는 환기 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-ventilation-routine/",
+          "url": "https://blog.omongstudio.com/posts/winter-ventilation-routine/",
           "date": "2026-11-28",
           "category": "생활 정보",
           "excerpt": "겨울 환기는 창을 조금 오래 열어 두는 것보다, 마주 보는 창을 활짝 열어 짧게 바꾸는 쪽이 덜 춥다. 요리·샤워·빨래처럼 습기와 냄새가 생기는 때를 환기 타이밍으로 잡고, 창에 물방울이 맺히면 바로 신호로 보자."
         },
         {
           "title": "정문에서 500m, 치킨이 식는 15분",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/cheongdam-delivery-walk-ban/",
+          "url": "https://blog.omongstudio.com/posts/cheongdam-delivery-walk-ban/",
           "date": "2026-11-27",
           "category": "시사 4컷",
           "excerpt": "청담르엘은 4월부터 배달 오토바이의 지상·지하 출입을 막았다. 단지 폭이 500m라 안쪽 동까지 걸어서 왕복 15~20분. 라이더유니온이 12월 1일까지 답을 달라며 공문을 보냈다. 사유지라 법이 개입하지 못하는 갈등을 숫자로 정리했다."
         },
         {
           "title": "겨울 가습기, 습도보다 '물통 관리'부터 — 매일·주 1회·보관 세척 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-humidifier-cleaning-routine/",
+          "url": "https://blog.omongstudio.com/posts/winter-humidifier-cleaning-routine/",
           "date": "2026-11-27",
           "category": "생활 정보",
           "excerpt": "가습기는 켜는 것보다 물을 어떻게 다루느냐가 먼저다. 남은 물 버리고 말리기를 매일, 분해 세척을 주기적으로, 첨가제는 넣지 않기 — 이 세 가지를 순서대로 정리했다."
         },
         {
           "title": "햇볕이 23% 빠지자, 상추값이 121% 올랐다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/lettuce-price-sunlight-deficit/",
+          "url": "https://blog.omongstudio.com/posts/lettuce-price-sunlight-deficit/",
           "date": "2026-11-26",
           "category": "시사 4컷",
           "excerpt": "지난 한 달 일조시간은 평년보다 23% 부족했다. 그 사이 청상추 도매가는 121% 뛰었고, 소매 시금치는 11월 상순보다 30% 올랐다. 고점은 지났지만 여전히 평년보다 높은 값, 숫자로 정리했다."
         },
         {
           "title": "전기장판·온수매트, 온도보다 '접힘과 시간'부터 — 저온화상 없이 쓰는 겨울 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-electric-blanket-safety/",
+          "url": "https://blog.omongstudio.com/posts/winter-electric-blanket-safety/",
           "date": "2026-11-26",
           "category": "생활 정보",
           "excerpt": "전기장판 사고는 뜨거워서보다 오래 닿아 있거나, 접힌 채 쓰거나, 낡은 선을 그대로 써서 생기는 경우가 많다. 꺼내기 전 점검부터 잠잘 때 설정, 보관까지 순서대로 정리했다."
         },
         {
           "title": "경기가 너무 좋아서, 이자가 오릅니다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/bok-rate-hike-boom-interest-bill/",
+          "url": "https://blog.omongstudio.com/posts/bok-rate-hike-boom-interest-bill/",
           "date": "2026-11-25",
           "category": "시사 4컷",
           "excerpt": "수출은 1조달러를 넘었고 소비심리는 두 달째 내려갔다. 26일 금통위를 앞두고 기준금리 3.00%→3.25% 인상 전망이 나온다. 호황의 온기와 내 대출 이자 사이의 거리를 숫자로 정리했다."
         },
         {
           "title": "겨울 정전기, 손끝보다 '습도와 옷 소재'부터 — 덜 튀게 만드는 생활 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-static-electricity-humidity-fabric/",
+          "url": "https://blog.omongstudio.com/posts/winter-static-electricity-humidity-fabric/",
           "date": "2026-11-25",
           "category": "생활 정보",
           "excerpt": "문고리만 잡아도 따끔하고 니트를 벗을 때마다 머리가 선다면, 손을 탓하기 전에 실내 습도와 겹쳐 입은 옷의 조합부터 본다. 정전기가 쌓이는 이유와 덜 튀게 만드는 순서를 정리했다."
         },
         {
           "title": "4,700을 지킨 건 지수뿐이었다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/kospi-4700-index-vs-my-account/",
+          "url": "https://blog.omongstudio.com/posts/kospi-4700-index-vs-my-account/",
           "date": "2026-11-24",
           "category": "시사 4컷",
           "excerpt": "코스피는 3.31% 빠진 4,708.54로 마감하며 4,700선을 지켰다. 그 선을 지킨 돈이 어디서 왔는지, 지수 방어와 내 계좌 사이의 거리를 숫자로 정리했다."
         },
         {
           "title": "겨울 결로·곰팡이, 습도보다 '벽 온도'부터 — 이슬점표로 위험 구간 계산하기",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-condensation-mold-dew-point/",
+          "url": "https://blog.omongstudio.com/posts/winter-condensation-mold-dew-point/",
           "date": "2026-11-24",
           "category": "생활 정보",
           "excerpt": "같은 습도 50%라도 어떤 집은 창틀이 젖고 어떤 집은 멀쩡하다. 결로를 가르는 건 공기가 아니라 가장 차가운 벽면의 온도다. 이슬점표로 우리 집 위험 구간을 먼저 계산하는 방법."
         },
         {
           "title": "96만 원 팔아 63만 원 받았다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/delivery-app-fee-net-settlement/",
+          "url": "https://blog.omongstudio.com/posts/delivery-app-fee-net-settlement/",
           "date": "2026-11-23",
           "category": "시사 4컷",
           "excerpt": "하루 매출 96만6,000원을 올린 한식당의 정산금은 63만3,994원이었다. 34%가 빠져나간 정산서의 항목을 하나씩 뜯어보고, 배달앱 수수료가 사장과 손님 사이에서 어떻게 오가는지 숫자로 정리했다."
         },
         {
           "title": "겨울철 자동차 배터리 방전, 블랙박스 설정부터 — 12.2V와 주차 3일 계산",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-car-battery-dashcam-drain/",
+          "url": "https://blog.omongstudio.com/posts/winter-car-battery-dashcam-drain/",
           "date": "2026-11-23",
           "category": "생활 정보",
           "excerpt": "한파 아침 시동이 안 걸리는 건 그날의 추위 때문이 아니다. 앞선 사흘 밤 주차 녹화가 배터리를 미리 깎아 놓는다. 전압표와 소비전력으로 남은 시간을 계산하고, 설정 네 가지만 바꾸는 방법."
         },
         {
           "title": "집값은 꺾였는데, 전세는 안 꺾였다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/jeonse-up-sale-price-flat/",
+          "url": "https://blog.omongstudio.com/posts/jeonse-up-sale-price-flat/",
           "date": "2026-11-22",
           "category": "시사 4컷",
           "excerpt": "서울 아파트 매매는 0.03%, 전세는 0.14% 올랐다. 강남구는 매매가 0.30% 빠지는 동안 전세가 0.22% 올랐다. 입주 물량이 반토막 난 시장에서 두 숫자가 반대로 가는 이유를 정리했다."
         },
         {
           "title": "겨울 수도계량기 동파, 영하 5도부터 위험 — 채우기·틀기·녹이기 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-water-meter-freeze-prevention/",
+          "url": "https://blog.omongstudio.com/posts/winter-water-meter-freeze-prevention/",
           "date": "2026-11-22",
           "category": "생활 정보",
           "excerpt": "한파 아침에 물이 안 나오면 대개 계량기가 얼어 있다. 서울시 기준 최저기온 영하 5도면 이미 '관심' 단계고, 채우기·틀기·녹이기 세 동작이면 대부분 막을 수 있다."
         },
         {
           "title": "사과는 29% 내렸는데, 케이크는 15.6% 올랐다",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/cake-price-up-producer-price-down/",
+          "url": "https://blog.omongstudio.com/posts/cake-price-up-producer-price-down/",
           "date": "2026-11-21",
           "category": "시사 4컷",
           "excerpt": "스타벅스가 '부생카'를 11년 만에 700원(15.6%) 올린다. 같은 날 발표된 10월 생산자물가는 0.1% 하락, 사과는 29.2%, 돼지고기는 12.8% 내렸다. 원가는 내려가는데 매대의 가격표만 새로 붙는 이유를 숫자로 짚었다."
         },
         {
           "title": "겨울 전기 난방기기, 한 달에 얼마 나올까 — 소비전력표로 먼저 계산하는 법",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-electric-heating-cost-calc/",
+          "url": "https://blog.omongstudio.com/posts/winter-electric-heating-cost-calc/",
           "date": "2026-11-21",
           "category": "생활 정보",
           "excerpt": "전기장판 하나는 한 달 1만 2천원, 같은 기간 전기온풍기는 13만원입니다. 라벨의 W를 kWh로 바꾸고 누진 단계에 넣으면 차이가 어디서 나는지 숫자로 보입니다."
         },
         {
           "title": "AI 회사가 143조를 모았다, 내 구독료로",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-ipo-subscription-bill/",
+          "url": "https://blog.omongstudio.com/posts/ai-ipo-subscription-bill/",
           "date": "2026-11-20",
           "category": "시사 4컷",
           "excerpt": "앤트로픽이 나스닥 상장 첫날 사상 최대인 1,073억 달러(약 143조원)를 조달했다. AI로 콘텐츠를 만드는 사람은 매달 구독료를 내고, 그 구독료가 모여 143조가 됐다. 숫자를 뜯어보면 남는 질문은 하나다."
         },
         {
           "title": "겨울 야외 촬영, 배터리가 먼저 죽는다 — 0도 아래에서 스마트폰 지키는 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-outdoor-shooting-cold-battery/",
+          "url": "https://blog.omongstudio.com/posts/winter-outdoor-shooting-cold-battery/",
           "date": "2026-11-20",
           "category": "크리에이터 장비",
           "excerpt": "영하에서 화면이 꺼지는 건 배터리가 닳아서가 아니라 추워서다. 촬영 전 보온, 촬영 중 컷 길이, 실내에 들어온 뒤 결로까지 순서대로 정리했습니다."
         },
         {
           "title": "한한령 빗장 풀렸다는데, 내 콘텐츠는 아직 심사 중",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/hanryu-fta-content-gate/",
+          "url": "https://blog.omongstudio.com/posts/hanryu-fta-content-gate/",
           "date": "2026-11-19",
           "category": "시사 4컷",
           "excerpt": "한중 FTA 서비스·투자 후속협상이 8년 8개월 만에 실질 타결됐다. 영화·게임 최혜국대우, 공동제작 확대까지. 그런데 사전 심사는 사라지지 않았고, 발효까지는 아직 절차가 남았다."
         },
         {
           "title": "겨울 실내 빨래, 냄새 없이 하루 만에 말리는 순서 — 세제량·탈수·널어 두는 간격",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-indoor-laundry-drying/",
+          "url": "https://blog.omongstudio.com/posts/winter-indoor-laundry-drying/",
           "date": "2026-11-19",
           "category": "생활 정보",
           "excerpt": "겨울 실내 건조는 시간이 아니라 순서 문제다. 세제를 줄이고, 탈수를 끝까지 하고, 간격을 띄워 널면 같은 방에서도 하루 안에 마른다."
         },
         {
           "title": "AI로 주 3.7시간 아꼈는데, 생산성은 그대로인 이유",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-saves-hours-productivity-gap/",
+          "url": "https://blog.omongstudio.com/posts/ai-saves-hours-productivity-gap/",
           "date": "2026-11-18",
           "category": "시사 4컷",
           "excerpt": "한국은행 조사에서 직장인 3명 중 2명이 AI를 쓴다고 답했다. 아낀 시간은 주 3.7시간. 그런데 그 시간의 63%는 다시 일이 되어 돌아왔다."
         },
         {
           "title": "수능장 와이파이 차단, AI 커닝은 정말 막힐까",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/exam-wifi-block-ai-cheating/",
+          "url": "https://blog.omongstudio.com/posts/exam-wifi-block-ai-cheating/",
           "date": "2026-11-18",
           "category": "시사 4컷",
           "excerpt": "수능 전날, 정부는 시험장 공공 와이파이를 끄겠다고 했다. 끄면 사라지는 건 공용 인터넷 한 줄이고, 개인 통신으로 붙는 길은 그대로 남는다."
         },
         {
           "title": "겨울 난방비, 온도보다 '새는 열'부터 — 창문 단열·문풍지·서큘레이터 실전 순서",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-heating-insulation-checklist/",
+          "url": "https://blog.omongstudio.com/posts/winter-heating-insulation-checklist/",
           "date": "2026-11-18",
           "category": "생활 정보",
           "excerpt": "난방비는 보일러를 몇 도로 두느냐보다 열이 어디로 빠져나가느냐에서 갈린다. 창문, 문틀, 천장에 갇힌 공기 순서로 막고 섞는 방법을 정리했다."
         },
         {
           "title": "홍보영상, 롱폼과 숏폼 중 무엇을 먼저 만들어야 할까",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/brand-video-longform-or-shortform-first/",
+          "url": "https://blog.omongstudio.com/posts/brand-video-longform-or-shortform-first/",
           "date": "2026-11-17",
           "category": "AI 제작",
           "excerpt": "예산이 한정된 브랜드가 가장 먼저 부딪히는 질문입니다. 도달이 목적이면 숏폼, 신뢰가 목적이면 롱폼이 먼저입니다. 순서를 잘못 잡으면 같은 돈으로 두 배를 다시 쓰게 됩니다."
         },
         {
           "title": "자취 고정비 줄이는 생필품 루틴 — 화장지·생수·세제·제로음료 단가로 계산하기",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/essentials-unit-price-routine/",
+          "url": "https://blog.omongstudio.com/posts/essentials-unit-price-routine/",
           "date": "2026-11-17",
           "category": "생활 정보",
           "excerpt": "매달 나가는 생활비는 아껴서 줄이는 게 아니라 한 번 정해서 반복하면 줄어든다. 화장지·생수·세제·제로음료 네 품목을 단가와 재구매 주기로 계산했다."
         },
         {
           "title": "이사·입주청소·타이어렌탈·장기렌트, 상담 전에 확인할 것들",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/move-clean-rental-checklist/",
+          "url": "https://blog.omongstudio.com/posts/move-clean-rental-checklist/",
           "date": "2026-11-17",
           "category": "생활 정보",
           "excerpt": "무료 견적이 무료로 끝나지 않는 이유는 대부분 같은 네 가지 항목입니다. 평수, 날짜, 추가 작업, 약정 조건을 먼저 숫자로 만들어 두면 견적이 흔들리지 않습니다."
         },
         {
           "title": "AI 숏폼·뮤직비디오 외주, 맡기기 전에 확인할 다섯 가지",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/ai-video-outsourcing-checklist/",
+          "url": "https://blog.omongstudio.com/posts/ai-video-outsourcing-checklist/",
           "date": "2026-11-16",
           "category": "AI 제작",
           "excerpt": "같은 'AI 뮤비'라도 결과는 견적서에 적힌 항목에서 갈린다. 음원 권리, 캐릭터 일관성 기준, 납품 규격, 수정 범위, 2차 활용권까지 계약 전에 확인할 다섯 줄."
         },
         {
           "title": "스마트폰 촬영, 조명과 마이크만 바꿔도 달라지는 것 — 1인 세팅 30분",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/smartphone-light-and-mic-setup/",
+          "url": "https://blog.omongstudio.com/posts/smartphone-light-and-mic-setup/",
           "date": "2026-11-16",
           "category": "크리에이터 장비",
           "excerpt": "카메라를 바꾸는 것보다 빛과 소리를 먼저 잡는 편이 빠르다. 창가 자연광 쓰는 법부터 링라이트 각도, 무선 마이크 음량 기준까지 30분 순서로 정리했다."
         },
         {
           "title": "겨울철 실내 습도 40~60%, 가습기 고르는 기준과 방한 준비",
-          "url": "https://theloz33-bot.github.io/omong-kr-lab/posts/winter-indoor-humidity-humidifier-guide/",
+          "url": "https://blog.omongstudio.com/posts/winter-indoor-humidity-humidifier-guide/",
           "date": "2026-11-16",
           "category": "생활 정보",
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."

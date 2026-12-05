@@ -16,9 +16,9 @@ Live: <https://theloz33-bot.github.io/>
 | `/disclosure/` | Affiliate links, advertising, commissions, editorial independence |
 | `/ads.txt` | Comment-only stub until AdSense issues the publisher ID |
 
-Both journals live in their own repositories and are served under this domain:
+Both journals live in their own repositories. The Korean journal is served on its custom domain; the English journal is served under this domain:
 
-- Korean journal — <https://theloz33-bot.github.io/omong-kr-lab/>
+- Korean journal — <https://blog.omongstudio.com/>
 - English journal — <https://theloz33-bot.github.io/omong-studio-journal/>
 
 ## Build

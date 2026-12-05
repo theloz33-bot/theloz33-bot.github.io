@@ -292,7 +292,7 @@ def build() -> int:
         "privacy": "/privacy/",
         "contact": "/contact/",
         "disclosure": "/disclosure/",
-        "kr": kr.get("url", "https://theloz33-bot.github.io/omong-kr-lab/"),
+        "kr": kr.get("url", "https://blog.omongstudio.com/"),
         "en": en.get("url", "https://theloz33-bot.github.io/omong-studio-journal/"),
     }
 
@@ -399,7 +399,9 @@ def build() -> int:
                 "description": html.escape(description, quote=True),
                 "canonical": canonical,
                 "base": "/",
-                "nav": nav_html(key),
+                "nav": nav_html(key, kr.get("url", "https://blog.omongstudio.com/"), en.get("url", "https://theloz33-bot.github.io/omong-studio-journal/")),
+                "kr_rss": kr.get("rss", "https://blog.omongstudio.com/rss.xml"),
+                "en_rss": en.get("rss", "https://theloz33-bot.github.io/omong-studio-journal/rss.xml"),
                 "content": content,
                 "year": year,
                 "jsonld": structured_data(key, title, description, canonical),
@@ -430,7 +432,9 @@ def build() -> int:
                 "description": "주소가 바뀌었거나 없는 페이지입니다.",
                 "canonical": f"{site['base_url'].rstrip('/')}/404.html",
                 "base": "/",
-                "nav": nav_html(""),
+                "nav": nav_html("", kr.get("url", "https://blog.omongstudio.com/"), en.get("url", "https://theloz33-bot.github.io/omong-studio-journal/")),
+                "kr_rss": kr.get("rss", "https://blog.omongstudio.com/rss.xml"),
+                "en_rss": en.get("rss", "https://theloz33-bot.github.io/omong-studio-journal/rss.xml"),
                 "content": notfound,
                 "year": year,
                 "jsonld": "",
@@ -487,11 +491,11 @@ def build() -> int:
     return 0
 
 
-def nav_html(current: str) -> str:
+def nav_html(current: str, kr_url: str = "", en_url: str = "") -> str:
     items = [
         ("about", "/about/", "스튜디오"),
-        ("kr", "https://theloz33-bot.github.io/omong-kr-lab/", "한국어 저널"),
-        ("en", "https://theloz33-bot.github.io/omong-studio-journal/", "English journal"),
+        ("kr", kr_url or "https://blog.omongstudio.com/", "한국어 저널"),
+        ("en", en_url or "https://theloz33-bot.github.io/omong-studio-journal/", "English journal"),
         ("contact", "/contact/", "문의"),
     ]
     links = []
