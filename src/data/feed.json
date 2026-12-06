@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,20 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "추운 아침 타이어 경고등, 바람 빠진 게 아닐 수도 — 겨울 타이어 공기압 점검 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-tire-pressure-check/",
+          "date": "2026-12-06",
+          "category": "생활 정보",
+          "excerpt": "기온이 떨어지면 타이어 속 공기가 수축해 공기압이 낮아진다. 운전석 문 옆 스티커의 권장값을 확인하고, 달리기 전 차가운 상태에서 재고, 네 바퀴를 같이 맞추는 순서가 먼저다."
+        },
+        {
+          "title": "가스·수도·택시까지 줄인상, 연말 고지서에 찍힌 숫자",
+          "url": "https://blog.omongstudio.com/posts/year-end-public-utility-bill-hike/",
+          "date": "2026-12-06",
+          "category": "시사 4컷",
+          "excerpt": "충북 택시는 12월 19일부터 4,000원에서 4,700원으로, 용인 가정용 상수도는 12월 고지분부터 t당 460원에서 480원으로 오른다. 반대로 주택용 전기·도시가스는 아직 동결이다. 무엇이 오르고 무엇이 그대로인지 고지서 단위로 정리했다."
+        },
         {
           "title": "AI가 금을 녹였다, 비트코인 하루 10.7% 폭락",
           "url": "https://blog.omongstudio.com/posts/ai-crypto-decryption-shock-bitcoin-crash/",
@@ -319,7 +333,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 44,
+      "count": 46,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -336,6 +350,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "The Same Bottle in Every Shot: Building a Product Reference Pack for AI Video",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-product-video-reference-pack/",
+          "date": "2026-12-06",
+          "category": "Short-Form Production",
+          "excerpt": "In AI product ads, the product is the one thing that must not drift. A small reference pack, prepared before the first generation, keeps the label, shape and colour the same across every shot and makes drifted shots easy to spot."
+        },
         {
           "title": "Shots That Cut Together: Screen Direction, Eyelines and Match Cuts for AI Video",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-shot-continuity-cuts/",
@@ -519,7 +540,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 26,
+      "count": 27,
       "categories": [
         "Short-Form Production",
         "Product",
