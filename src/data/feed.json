@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,20 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "컴퓨터값 25% 올랐다, AI가 메모리를 먹어 치워서",
+          "url": "https://blog.omongstudio.com/posts/chipflation-computer-tablet-price-surge/",
+          "date": "2026-12-07",
+          "category": "시사 4컷",
+          "excerpt": "지난달 컴퓨터 가격은 1년 전보다 25.1%, 태블릿 등 휴대용 기기는 24.3% 올랐다. 100만원짜리 노트북이 125만원이 된 셈이다. 원인은 AI 데이터센터가 메모리 생산을 가져가 버린 '칩플레이션'이다."
+        },
+        {
+          "title": "두꺼운 겨울 이불, 빨기 전에 '세탁 표시와 세탁기 용량'부터 — 집에서 빨고 말리는 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-duvet-wash-dry/",
+          "date": "2026-12-07",
+          "category": "생활 정보",
+          "excerpt": "겨울 이불은 빨기 전에 세탁 표시로 물세탁 가능 여부와 충전재를 확인하고, 세탁기에 무리 없이 들어가는지부터 본다. 빨고 난 뒤에는 속까지 완전히 말리는 것이 가장 중요하다."
+        },
         {
           "title": "추운 아침 타이어 경고등, 바람 빠진 게 아닐 수도 — 겨울 타이어 공기압 점검 순서",
           "url": "https://blog.omongstudio.com/posts/winter-tire-pressure-check/",
@@ -333,7 +347,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 46,
+      "count": 48,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -350,6 +364,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Cutaways That Save the Edit: Planning Insert Shots and B-Roll for AI Video",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-cutaways-insert-shots/",
+          "date": "2026-12-07",
+          "category": "Short-Form Production",
+          "excerpt": "Cutaways and insert shots are the cheapest repair kit in an AI video edit. Planned on the shot list and generated as a small batch, they hide drift between hero shots, cover voiceover changes and let the edit breathe without regenerating the shots that already work."
+        },
         {
           "title": "The Same Bottle in Every Shot: Building a Product Reference Pack for AI Video",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-product-video-reference-pack/",
@@ -540,7 +561,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 27,
+      "count": 28,
       "categories": [
         "Short-Form Production",
         "Product",
