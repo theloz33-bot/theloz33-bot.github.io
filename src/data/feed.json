@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,20 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "손 닦으려다 세균을 발랐다, 식당 물티슈 기준치 3,280배",
+          "url": "https://blog.omongstudio.com/posts/restaurant-wet-wipes-bacteria-3280-times/",
+          "date": "2026-12-08",
+          "category": "시사 4컷",
+          "excerpt": "서울시가 위생용품 제조업소 40곳을 전수조사한 결과 음식점용 물티슈에서 기준치(1g당 2,500CFU)의 3,280배인 820만CFU의 세균이 나왔다. 항균·살균 성분을 넣지 않았고 자가품질검사도 1년 8개월 동안 하지 않았다."
+        },
+        {
+          "title": "겨울 워셔액, 얼기 전에 '남은 여름용 비우기'부터 — 사계절용에서 겨울용으로 바꾸는 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-washer-fluid-change/",
+          "date": "2026-12-08",
+          "category": "생활 정보",
+          "excerpt": "겨울 워셔액은 새로 붓기 전에 탱크에 남은 여름용을 최대한 써서 비우는 것이 먼저다. 섞이면 묽어져 얼 수 있으니, 라벨의 사용 온도와 성분을 확인하고 물을 타지 않은 채로 채운다."
+        },
         {
           "title": "컴퓨터값 25% 올랐다, AI가 메모리를 먹어 치워서",
           "url": "https://blog.omongstudio.com/posts/chipflation-computer-tablet-price-surge/",
@@ -347,7 +361,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 48,
+      "count": 50,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -364,6 +378,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "One Move per Shot: Planning and Prompting Camera Movement in AI Video",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-camera-movement-one-move/",
+          "date": "2026-12-08",
+          "category": "Short-Form Production",
+          "excerpt": "Camera movement in AI video works best when each shot gets one planned move with a clear start and end, written on the shot list before prompting. Mixed or vague moves are a common cause of warped backgrounds and shots that will not cut together."
+        },
         {
           "title": "Cutaways That Save the Edit: Planning Insert Shots and B-Roll for AI Video",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-cutaways-insert-shots/",
@@ -561,7 +582,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 28,
+      "count": 29,
       "categories": [
         "Short-Form Production",
         "Product",
