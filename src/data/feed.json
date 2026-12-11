@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "겨울 세탁기 동파, 한파 전에 '호스 속 남은 물 빼기'부터 — 얼기 전 점검과 얼었을 때 녹이는 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-washing-machine-freeze/",
+          "date": "2026-12-11",
+          "category": "생활 정보",
+          "excerpt": "겨울 세탁기가 얼어 멈추는 건 대부분 호스와 급수 쪽에 남은 물 때문이다. 한파 전에는 수도꼭지를 잠그고 급수·배수 호스의 물을 빼 두고, 이미 얼었다면 뜨거운 물 대신 미지근한 물과 따뜻한 수건으로 천천히 녹인다."
+        },
         {
           "title": "겨울 실내 화분, 물 주기보다 '자리 옮기기'부터 — 창가 냉기·난방 바람 피해 키우는 순서",
           "url": "https://blog.omongstudio.com/posts/winter-houseplant-care/",
@@ -368,7 +375,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 51,
+      "count": 52,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -385,6 +392,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Room to Cut: Planning Head and Tail Handles When Generating AI Video Shots",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-shot-handles-trim-room/",
+          "date": "2026-12-11",
+          "category": "Short-Form Production",
+          "excerpt": "An AI clip that is exactly as long as the moment you need leaves the editor nothing to trim. Plan a little extra before and after the action in every shot, write it into the prompt and the shot list, and pick the cut points in the edit rather than in the generator."
+        },
         {
           "title": "Light from the Same Side: Keeping Lighting and Time of Day Consistent Across AI Video Shots",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-lighting-continuity/",
@@ -596,7 +610,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 30,
+      "count": 31,
       "categories": [
         "Short-Form Production",
         "Product",
