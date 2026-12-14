@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "난방 텐트, 고르기 전에 알아 둘 것 — 크기·소재 확인과 안전하게 쓰는 법",
+          "url": "https://blog.omongstudio.com/posts/winter-heating-tent-guide/",
+          "date": "2026-12-14",
+          "category": "생활 정보",
+          "excerpt": "난방 텐트는 방 전체가 아니라 잠자리 주변의 따뜻한 공기를 붙잡아 두는 도구다. 침대나 매트 크기에 맞는 제품을 고르고, 아침마다 열어 환기해 습기를 빼며, 안에서 쓰는 전열 기구는 설명서가 허용하는 것만 쓴다."
+        },
         {
           "title": "겨울 도어락, 갑자기 안 열리면 '배터리와 비상 전원'부터 — 추위에 먹통 될 때 점검 순서",
           "url": "https://blog.omongstudio.com/posts/winter-door-lock-battery-freeze/",
@@ -389,7 +396,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 54,
+      "count": 55,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -406,6 +413,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Keep Text Out of the Generated Frame: Adding Titles, Labels and Logos in the Edit",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-on-screen-text-in-edit/",
+          "date": "2026-12-14",
+          "category": "Short-Form Production",
+          "excerpt": "AI video generators are unreliable at drawing words: letters warp, logos drift and signs change between shots. The safer workflow is to ask for clean frames with space reserved for text, then add every title, label, price and logo in the edit where it stays sharp and editable."
+        },
         {
           "title": "The Same Room in Every Shot: Building a Location Reference Sheet for AI Video",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-location-reference-sheet/",
@@ -638,7 +652,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 33,
+      "count": 34,
       "categories": [
         "Short-Form Production",
         "Product",
