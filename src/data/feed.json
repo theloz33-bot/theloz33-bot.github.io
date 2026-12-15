@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "겨울 장기 외출·여행 전 집 점검, 보일러 '외출 모드'부터 — 동파 없이 비우는 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-trip-home-check-boiler-away-mode/",
+          "date": "2026-12-15",
+          "category": "생활 정보",
+          "excerpt": "겨울에 며칠 집을 비울 때는 보일러를 끄지 말고 외출 모드나 낮은 온도로 켜 두는 것이 기본이다. 그다음 수도·세탁기 동파 대비, 창문·가스·전기 정리, 냉장고 정리 순서로 점검하면 돌아와서 생길 문제를 크게 줄일 수 있다."
+        },
         {
           "title": "난방 텐트, 고르기 전에 알아 둘 것 — 크기·소재 확인과 안전하게 쓰는 법",
           "url": "https://blog.omongstudio.com/posts/winter-heating-tent-guide/",
@@ -396,7 +403,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 55,
+      "count": 56,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -413,6 +420,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Last Frame, First Frame: Chaining AI Video Shots into a Longer Continuous Take",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-last-frame-chaining/",
+          "date": "2026-12-15",
+          "category": "Short-Form Production",
+          "excerpt": "Most AI video generators produce short clips, so a longer continuous move has to be built from several generations. Export the final frame of one clip, use it as the start image of the next, keep the prompt and motion consistent, and hide the joins with a cut or a short overlap in the edit."
+        },
         {
           "title": "Keep Text Out of the Generated Frame: Adding Titles, Labels and Logos in the Edit",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-on-screen-text-in-edit/",
@@ -652,7 +666,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 34,
+      "count": 35,
       "categories": [
         "Short-Form Production",
         "Product",
