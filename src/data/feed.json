@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "겨울 텀블러·보온병 냄새, 몸통보다 '뚜껑 고무 패킹'부터 — 분해해서 씻고 말리는 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-tumbler-thermos-cleaning/",
+          "date": "2026-12-16",
+          "category": "생활 정보",
+          "excerpt": "텀블러와 보온병에서 나는 냄새는 대개 몸통이 아니라 뚜껑과 고무 패킹 틈에서 시작된다. 쓰고 나면 바로 헹구고, 뚜껑을 분해해 패킹을 따로 씻은 뒤 완전히 말려서 조립하는 순서만 지켜도 냄새가 쌓이는 것을 줄일 수 있다."
+        },
         {
           "title": "겨울 장기 외출·여행 전 집 점검, 보일러 '외출 모드'부터 — 동파 없이 비우는 순서",
           "url": "https://blog.omongstudio.com/posts/winter-trip-home-check-boiler-away-mode/",
@@ -403,7 +410,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 56,
+      "count": 57,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -420,6 +427,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Record the Voiceover First: Timing an AI Video Edit to the Narration Track",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-voiceover-first-timing/",
+          "date": "2026-12-16",
+          "category": "Short-Form Production",
+          "excerpt": "When a short AI video is carried by narration, lock the voiceover before generating most of the footage. The finished read tells you how long each shot needs to be, where the cuts fall and which lines need a visual, so you generate to fit instead of stretching clips afterwards."
+        },
         {
           "title": "Last Frame, First Frame: Chaining AI Video Shots into a Longer Continuous Take",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-last-frame-chaining/",
@@ -666,7 +680,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 35,
+      "count": 36,
       "categories": [
         "Short-Form Production",
         "Product",
