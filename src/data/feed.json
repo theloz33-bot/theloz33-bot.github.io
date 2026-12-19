@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "겨울철 싱크대 배수구, 끓는 물 붓기 전에 '기름 닦기'부터 — 막힘과 냄새 줄이는 관리 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-kitchen-sink-grease-clog/",
+          "date": "2026-12-19",
+          "category": "생활 정보",
+          "excerpt": "겨울에는 수온과 배관 온도가 낮아져 설거지할 때 흘려보낸 기름기가 싱크대 배수관 안에서 금세 굳는다. 팬과 그릇의 기름은 씻기 전에 키친타월로 먼저 닦아내고, 설거지는 미지근한 물로 마무리하며, 배수구가 느려졌을 때도 팔팔 끓는 물 대신 따뜻한 물과 전용 세정 방법으로 관리하는 편이 안전하다."
+        },
         {
           "title": "겨울철 핫팩·손난로, 피부에 바로 붙이지 않기 — 저온화상 없이 쓰는 확인 순서",
           "url": "https://blog.omongstudio.com/posts/winter-hotpack-low-temp-burn-safety/",
@@ -424,7 +431,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 59,
+      "count": 60,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -441,6 +448,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Screen Direction and Eyelines in AI Video: Keeping Movement and Gazes Readable Across Cuts",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-screen-direction-eyelines/",
+          "date": "2026-12-19",
+          "category": "Short-Form Production",
+          "excerpt": "When a character walks left-to-right in one AI video shot and right-to-left in the next, or looks past the wrong side of the frame, viewers lose their sense of space immediately. Locking screen direction and eyelines before generation—and prompting framing explicitly—keeps every cut readable."
+        },
         {
           "title": "Wardrobe and Prop Continuity in AI Video: Keeping Clothes and Objects Consistent Across Cuts",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-wardrobe-prop-continuity/",
@@ -708,7 +722,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 38,
+      "count": 39,
       "categories": [
         "Short-Form Production",
         "Product",
