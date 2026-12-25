@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "겨울철 옷장·붙박이장 결로와 곰팡이 예방법, 외투 수납 전 건조·제습·환기 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-closet-condensation-mold-care/",
+          "date": "2026-12-25",
+          "category": "생활 정보",
+          "excerpt": "겨울철 외벽에 맞닿은 옷장과 붙박이장은 실내 따뜻한 공기와 차가운 벽면이 만나 결로와 곰팡이가 생기기 쉽다. 외투 수납 전 습기 제거, 벽면 이격, 제습제 배치와 주기적 환기 순서를 지키면 옷장 냄새와 의류 손상을 줄일 수 있다."
+        },
         {
           "title": "겨울철 가죽 신발·스웨이드 부츠 눈·염화칼슘 얼룩 제거와 보관 관리법",
           "url": "https://blog.omongstudio.com/posts/winter-leather-suede-boots-salt-care/",
@@ -459,7 +466,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 64,
+      "count": 65,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -476,6 +483,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "AI Video Upscaling and Export Bitrate: Keeping Short-Form Cuts Sharp After Platform Compression",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-upscaling-export-bitrate/",
+          "date": "2026-12-25",
+          "category": "Short-Form Production",
+          "excerpt": "AI video clips often look clean in your editor and then fall apart into mushy gradients and blocky edges after social platforms recompress them. Locking your sequence resolution, upscaling only your keeper selects, and exporting a clean master with restrained sharpening keeps vertical cuts crisp on phone screens."
+        },
         {
           "title": "AI Video Speed Ramps and Frame Rate Matching: Fixing Floaty Motion in the Edit",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-speed-ramps-frame-rate/",
@@ -778,7 +792,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 43,
+      "count": 44,
       "categories": [
         "Short-Form Production",
         "Product",
