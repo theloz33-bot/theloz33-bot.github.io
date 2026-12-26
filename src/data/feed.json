@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "겨울철 냉장고·냉동실 성에 제거와 문 패킹 점검법, 냉기 누수와 냄새 줄이는 관리 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-fridge-freezer-frost-gasket-care/",
+          "date": "2026-12-26",
+          "category": "생활 정보",
+          "excerpt": "겨울철 실내 난방으로 주방 온도가 올라가면 냉장고 문을 여닫을 때 들어간 습기가 냉동실 성에와 냉장실 냄새로 쌓이기 쉽다. 문 패킹 밀착 점검, 안전한 성에 제거, 내부 선반 정리 순서를 지켜 관리하면 냉기 손실과 식재료 변질을 줄일 수 있다."
+        },
         {
           "title": "겨울철 옷장·붙박이장 결로와 곰팡이 예방법, 외투 수납 전 건조·제습·환기 순서",
           "url": "https://blog.omongstudio.com/posts/winter-closet-condensation-mold-care/",
@@ -466,7 +473,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 65,
+      "count": 66,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -483,6 +490,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "AI Video B-Roll Libraries and Reusable Shot Banks: Building a Footage Vault Across Episodes",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-b-roll-shot-bank/",
+          "date": "2026-12-26",
+          "category": "Short-Form Production",
+          "excerpt": "Regenerating every establishing shot, texture cutaway, and transition beat from scratch drains credits and slows down recurring short-form edits. Organizing clean, neutral B-roll takes into a tagged shot bank lets you assemble new episodes faster while keeping visual continuity across a series."
+        },
         {
           "title": "AI Video Upscaling and Export Bitrate: Keeping Short-Form Cuts Sharp After Platform Compression",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-upscaling-export-bitrate/",
@@ -792,7 +806,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 44,
+      "count": 45,
       "categories": [
         "Short-Form Production",
         "Product",
