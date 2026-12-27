@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "겨울철 공기청정기 관리, 필터 교체보다 '프리필터 먼지 털기'부터 — 흡입력과 냄새 지키는 청소 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-air-purifier-prefilter-care/",
+          "date": "2026-12-27",
+          "category": "생활 정보",
+          "excerpt": "겨울에는 창문을 닫고 지내는 시간이 길어 실내 먼지와 생활 냄새가 공기청정기로 몰리기 쉽다. 바깥쪽 프리필터의 먼지를 먼저 털어내고, 물세척 가능 여부를 설명서에서 확인한 뒤 완전히 말려 끼우면 흡입력 저하와 퀴퀴한 냄새를 줄일 수 있다."
+        },
         {
           "title": "겨울철 냉장고·냉동실 성에 제거와 문 패킹 점검법, 냉기 누수와 냄새 줄이는 관리 순서",
           "url": "https://blog.omongstudio.com/posts/winter-fridge-freezer-frost-gasket-care/",
@@ -473,7 +480,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 66,
+      "count": 67,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -490,6 +497,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "AI Video Depth of Field and Focus: Keeping the Subject Sharp Across Generated Shots",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-depth-of-field-focus/",
+          "date": "2026-12-27",
+          "category": "Short-Form Production",
+          "excerpt": "AI video shots often look fine on their own but fall apart in a sequence when one clip has a soft, blurred background and the next renders the same room sharp from front to back. Planning depth of field and focus in the prompt, and checking it before the edit, keeps a sequence feeling like it came from one camera."
+        },
         {
           "title": "AI Video B-Roll Libraries and Reusable Shot Banks: Building a Footage Vault Across Episodes",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-b-roll-shot-bank/",
@@ -806,7 +820,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 45,
+      "count": 46,
       "categories": [
         "Short-Form Production",
         "Product",
