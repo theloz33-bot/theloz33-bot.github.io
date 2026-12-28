@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "전기밥솥 밥 냄새가 날 때, 고무패킹·증기배출구부터 — 겨울철 밥솥 청소 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-rice-cooker-gasket-steam-vent-cleaning/",
+          "date": "2026-12-28",
+          "category": "생활 정보",
+          "excerpt": "밥솥에서 쉰내나 묵은 냄새가 나면 내솥보다 뚜껑 안쪽 고무패킹과 증기배출구, 이슬받이에 쌓인 밥물 찌꺼기를 먼저 의심해 볼 만하다. 전원을 뽑고 식힌 뒤 분리 가능한 부품을 설명서대로 떼어 씻고, 완전히 말려 다시 끼우는 것이 기본 순서다."
+        },
         {
           "title": "겨울철 공기청정기 관리, 필터 교체보다 '프리필터 먼지 털기'부터 — 흡입력과 냄새 지키는 청소 순서",
           "url": "https://blog.omongstudio.com/posts/winter-air-purifier-prefilter-care/",
@@ -480,7 +487,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 67,
+      "count": 68,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -497,6 +504,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Directing Performance in AI Video: Prompting Expressions and Gestures That Read on a Phone Screen",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-character-performance-expressions/",
+          "date": "2026-12-28",
+          "category": "Short-Form Production",
+          "excerpt": "AI characters often look right but act wrong: a blank stare on an emotional line, a grin that arrives too early, or hands that wave for no reason. Directing one clear emotion and one readable action per shot, in plain prompt language, makes generated performances easier to read on a small vertical screen."
+        },
         {
           "title": "AI Video Depth of Field and Focus: Keeping the Subject Sharp Across Generated Shots",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-depth-of-field-focus/",
@@ -820,7 +834,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 46,
+      "count": 47,
       "categories": [
         "Short-Form Production",
         "Product",
