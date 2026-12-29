@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "전기포트 바닥에 하얀 물때가 생겼다면 — 겨울철 전기포트 석회 물때 세척 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-electric-kettle-scale-cleaning/",
+          "date": "2026-12-29",
+          "category": "생활 정보",
+          "excerpt": "전기포트 바닥의 하얀 얼룩은 대개 물에 든 광물 성분이 끓으면서 남은 물때(스케일)다. 전원을 뽑고 식힌 뒤 설명서가 허용하는 방법으로 구연산이나 식초 희석액을 넣어 끓이거나 불린 다음, 깨끗한 물로 여러 번 헹궈 내는 것이 기본 순서다."
+        },
         {
           "title": "전기밥솥 밥 냄새가 날 때, 고무패킹·증기배출구부터 — 겨울철 밥솥 청소 순서",
           "url": "https://blog.omongstudio.com/posts/winter-rice-cooker-gasket-steam-vent-cleaning/",
@@ -487,7 +494,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 68,
+      "count": 69,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -504,6 +511,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Hands on Products in AI Video: Directing Hand-Object Shots That Hold Up on Screen",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-hands-product-interaction/",
+          "date": "2026-12-29",
+          "category": "Short-Form Production",
+          "excerpt": "Hands touching products are where AI video most often breaks: fingers merge into packaging, grips change mid-shot, and labels warp. Keeping each hand shot to one simple, named action, framing so the product stays readable, and covering the risky moment with cutaways makes product ads far more reliable."
+        },
         {
           "title": "Directing Performance in AI Video: Prompting Expressions and Gestures That Read on a Phone Screen",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-character-performance-expressions/",
@@ -834,7 +848,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 47,
+      "count": 48,
       "categories": [
         "Short-Form Production",
         "Product",
