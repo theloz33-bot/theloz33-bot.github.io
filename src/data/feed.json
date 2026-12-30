@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "눈 맞은 우산, 바로 접어 두면 안 되는 이유 — 겨울철 젖은 우산 말리고 보관하는 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-wet-umbrella-drying-storage/",
+          "date": "2026-12-30",
+          "category": "생활 정보",
+          "excerpt": "눈이나 진눈깨비를 맞은 우산은 현관 밖에서 남은 눈을 털고, 펼쳐서 물기를 닦은 뒤 통풍이 되는 그늘에서 완전히 말려 보관하는 것이 좋다. 젖은 채로 커버에 넣어 두면 냄새가 나거나 우산살에 녹이 슬 수 있다."
+        },
         {
           "title": "전기포트 바닥에 하얀 물때가 생겼다면 — 겨울철 전기포트 석회 물때 세척 순서",
           "url": "https://blog.omongstudio.com/posts/winter-electric-kettle-scale-cleaning/",
@@ -494,7 +501,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 69,
+      "count": 70,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -511,6 +518,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Background Extras in AI Video: Directing Crowds Without Losing the Main Character",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-background-extras-crowds/",
+          "date": "2026-12-30",
+          "category": "Short-Form Production",
+          "excerpt": "Background extras in AI video work best as a few separated figures with simple, low-attention movement. Decide where they stand, what they do and how noticeable they are before generating, then check every take for people who merge, disappear or steal focus."
+        },
         {
           "title": "Hands on Products in AI Video: Directing Hand-Object Shots That Hold Up on Screen",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-hands-product-interaction/",
@@ -848,7 +862,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 48,
+      "count": 49,
       "categories": [
         "Short-Form Production",
         "Product",
