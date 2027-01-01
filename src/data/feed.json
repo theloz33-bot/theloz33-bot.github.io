@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "겨울철 무선 청소기, 흡입이 약해졌다면 — 먼지통과 브러시, 필터 청소 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-cordless-vacuum-dustbin-filter-cleaning/",
+          "date": "2027-01-01",
+          "category": "생활 정보",
+          "excerpt": "무선 청소기의 흡입이 약해졌다면 전원을 끄고 먼지통을 비운 뒤, 흡입구와 바닥에 닿는 브러시, 필터 순서로 막힌 곳을 살핀다. 필터는 사용설명서에서 물세척을 허용한 경우에만 씻고 완전히 말려서 조립한다."
+        },
         {
           "title": "연말 전자레인지 청소, 안쪽에 튄 음식물부터 — 겨울철 전자레인지 냄새와 오염 정리 순서",
           "url": "https://blog.omongstudio.com/posts/year-end-microwave-interior-cleaning/",
@@ -508,7 +515,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 71,
+      "count": 72,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -525,6 +532,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Mirrors and Reflections in AI Video: Directing Reflective Scenes That Read Clearly",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-mirrors-reflections/",
+          "date": "2027-01-01",
+          "category": "Short-Form Production",
+          "excerpt": "A mirror shot in AI video is easier to direct when the first frame already contains a correct reflection and both the character and the reflection perform the same small action. Review the reflected image separately before choosing a take."
+        },
         {
           "title": "Rain, Snow and Wind in AI Video: Directing Weather That Stays Consistent Across Shots",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-weather-rain-snow-wind/",
@@ -876,7 +890,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 50,
+      "count": 51,
       "categories": [
         "Short-Form Production",
         "Product",
