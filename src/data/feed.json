@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "journals": {
     "kr": {
       "name": "오몽 라이프 & AI 연구소",
@@ -10,6 +10,13 @@
       "blurb": "생활 정보와 1인 제작, AI 영상 외주를 직접 해보고 남긴 기록. 겨울철 습도처럼 계절마다 반복되는 질문과, 스마트폰 하나로 찍고 편집하는 순서를 숫자와 기준으로 정리합니다.",
       "blurb_en": "A Korean-language journal on household decisions, one-person production and AI video commissions, written from work actually done.",
       "posts": [
+        {
+          "title": "겨울철 에어프라이어에서 탄 냄새가 난다면 — 바스켓, 기름받이, 열선 청소 순서",
+          "url": "https://blog.omongstudio.com/posts/winter-air-fryer-grease-odor-cleaning/",
+          "date": "2027-01-02",
+          "category": "생활 정보",
+          "excerpt": "에어프라이어에서 전에 조리한 음식 냄새가 난다면 플러그를 뽑고 충분히 식힌 뒤 바스켓과 기름받이에 남은 기름과 찌꺼기부터 치운다. 본체와 열선은 물에 담그지 말고, 세척 방법은 사용설명서를 따른다."
+        },
         {
           "title": "겨울철 무선 청소기, 흡입이 약해졌다면 — 먼지통과 브러시, 필터 청소 순서",
           "url": "https://blog.omongstudio.com/posts/winter-cordless-vacuum-dustbin-filter-cleaning/",
@@ -515,7 +522,7 @@
           "excerpt": "난방을 켜면 방 안 습도는 조용히 30% 아래로 떨어진다. 40~60%를 지키는 방법, 가습기 세 방식의 차이, 핫팩을 쓸 때 지켜야 할 선을 정리했다."
         }
       ],
-      "count": 72,
+      "count": 73,
       "categories": [
         "생활 정보",
         "크리에이터 장비",
@@ -532,6 +539,13 @@
       "blurb": "Field notes on AI short-form series, music-video pipelines, speech audio and single-file tools. The order of operations, the levels in dB, and the stage that broke first.",
       "blurb_ko": "AI 숏폼 시리즈와 뮤직비디오 파이프라인, 음성 오디오, 단일 파일 도구에 대한 영문 실무 기록.",
       "posts": [
+        {
+          "title": "Flashbacks in AI Video: Directing Memories That Are Easy to Follow",
+          "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-flashbacks-memories/",
+          "date": "2027-01-02",
+          "category": "Short-Form Production",
+          "excerpt": "An AI video flashback is easier to follow when the present scene establishes a clear trigger, the memory uses one consistent visual and sound treatment, and the edit returns to the same present-day setup."
+        },
         {
           "title": "Mirrors and Reflections in AI Video: Directing Reflective Scenes That Read Clearly",
           "url": "https://theloz33-bot.github.io/omong-studio-journal/posts/ai-video-mirrors-reflections/",
@@ -890,7 +904,7 @@
           "excerpt": "One HTML file, no build step, no server, no login. For a solo creator selling small tools, that constraint is not a limitation — it is the whole product advantage."
         }
       ],
-      "count": 51,
+      "count": 52,
       "categories": [
         "Short-Form Production",
         "Product",
